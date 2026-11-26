@@ -2,13 +2,18 @@
 	"bottom_shell_layers": "5",
 	"bridge_density": "114%",
 	"bridge_flow": "1",
-	"bridge_speed": "8",
-	"brim_object_gap": "0.08",
+	"bridge_speed": [
+		"8"
+	],
 	"from": "User",
 	"inherits": "0.20mm Standard @Voron",
-	"internal_bridge_speed": "150%",
+	"internal_bridge_speed": [
+		"150%"
+	],
 	"name": "0.20mm Standard @Voron - Copy",
-	"overhang_1_4_speed": "0",
+	"overhang_1_4_speed": [
+		"0"
+	],
 	"print_extruder_id": [
 		"1"
 	],
@@ -16,11 +21,15 @@
 		"Direct Drive Standard"
 	],
 	"print_settings_id": "0.20mm Standard @Voron - Copy",
-	"slowdown_for_curled_perimeters": "1",
+	"slowdown_for_curled_perimeters": [
+		"1"
+	],
 	"sparse_infill_density": "40%",
 	"sparse_infill_pattern": "adaptivecubic",
 	"top_shell_layers": "5",
-	"travel_speed": "200",
+	"travel_speed": [
+		"200"
+	],
 	"version": "2.4.0.2",
 	"wall_loops": "4"
 }

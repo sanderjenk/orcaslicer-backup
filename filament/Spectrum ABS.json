@@ -3,27 +3,62 @@
 		"5"
 	],
 	"enable_pressure_advance": [
+		"1",
+		"1",
+		"1",
+		"1",
+		"1",
 		"1"
 	],
 	"fan_max_speed": [
+		"30",
+		"30",
+		"30",
+		"30",
+		"30",
 		"30"
 	],
 	"fan_min_speed": [
+		"0",
+		"0",
+		"0",
+		"0",
+		"0",
 		"0"
 	],
 	"filament_density": [
 		"1.05"
 	],
 	"filament_extruder_variant": [
-		"Direct Drive Standard"
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
 	],
 	"filament_flow_ratio": [
+		"0.95",
+		"0.95",
+		"0.95",
+		"0.95",
+		"0.95",
 		"0.95"
 	],
 	"filament_max_volumetric_speed": [
+		"18",
+		"18",
+		"18",
+		"18",
+		"18",
 		"18"
 	],
 	"filament_retraction_length": [
+		"0.2",
+		"0.2",
+		"0.2",
+		"0.2",
+		"0.2",
 		"0.2"
 	],
 	"filament_settings_id": [
@@ -40,10 +75,10 @@
 	],
 	"from": "User",
 	"hot_plate_temp": [
-		"115"
+		"118"
 	],
 	"hot_plate_temp_initial_layer": [
-		"115"
+		"118"
 	],
 	"inherits": "Generic ABS @System",
 	"name": "Spectrum ABS",
