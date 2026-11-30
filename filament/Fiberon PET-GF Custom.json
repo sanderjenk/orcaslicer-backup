@@ -2,14 +2,20 @@
 	"compatible_printers": [
 		"Voron 2.4 250 0.4 nozzle"
 	],
+	"filament_cost": [
+		"31"
+	],
 	"filament_extruder_variant": [
 		"Direct Drive Standard"
 	],
 	"filament_settings_id": [
-		"Fiberon PET-CF Custom"
+		"Fiberon PET-GF Custom"
 	],
 	"filament_shrink": [
 		"99.85%"
+	],
+	"filament_type": [
+		"PET-GF"
 	],
 	"from": "User",
 	"hot_plate_temp": [
@@ -19,7 +25,7 @@
 		"80"
 	],
 	"inherits": "Fiberon PET-CF @System",
-	"name": "Fiberon PET-CF Custom",
+	"name": "Fiberon PET-GF Custom",
 	"nozzle_temperature": [
 		"280"
 	],
