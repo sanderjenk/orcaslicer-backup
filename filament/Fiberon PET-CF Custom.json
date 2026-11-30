@@ -6,7 +6,10 @@
 		"Direct Drive Standard"
 	],
 	"filament_settings_id": [
-		"Fiberon PET-CF @System - Copy"
+		"Fiberon PET-CF Custom"
+	],
+	"filament_shrink": [
+		"99.85%"
 	],
 	"from": "User",
 	"hot_plate_temp": [
@@ -16,7 +19,7 @@
 		"80"
 	],
 	"inherits": "Fiberon PET-CF @System",
-	"name": "Fiberon PET-CF @System - Copy",
+	"name": "Fiberon PET-CF Custom",
 	"nozzle_temperature": [
 		"280"
 	],
