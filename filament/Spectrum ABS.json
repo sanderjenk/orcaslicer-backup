@@ -1,6 +1,6 @@
 {
 	"close_fan_the_first_x_layers": [
-		"5"
+		"8"
 	],
 	"default_filament_colour": [
 		"#009BFD"
@@ -78,13 +78,16 @@
 	],
 	"from": "User",
 	"hot_plate_temp": [
-		"118"
+		"115"
 	],
 	"hot_plate_temp_initial_layer": [
-		"118"
+		"115"
 	],
 	"inherits": "Generic ABS @System",
 	"name": "Spectrum ABS",
+	"overhang_fan_speed": [
+		"40"
+	],
 	"overhang_fan_threshold": [
 		"50%"
 	],
